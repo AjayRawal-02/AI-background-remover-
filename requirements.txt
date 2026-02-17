@@ -1,6 +1,6 @@
-PIL
+streamlit
 rembg
-stramlit
-os
-io
+Pillow
+onnxruntime
+
 # make sure to download rembg in gpu to run it faster like pip install "rembg[gpu]"

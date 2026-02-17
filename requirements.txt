@@ -1,0 +1,6 @@
+PIL
+rembg
+stramlit
+os
+io
+# make sure to download rembg in gpu to run it faster like pip install "rembg[gpu]"
